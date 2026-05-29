@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "sessionppdate",
+        "uuid": 509472,
+        "checksum": "iig97"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
